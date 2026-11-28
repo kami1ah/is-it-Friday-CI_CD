@@ -66,7 +66,7 @@ Given('today is {string}', function (givenDay) {
   this.today = givenDay;
 });
 
-When('I ask whether it\'s Friday yet', function () {
+When('I ask whether it is Friday yet', function () {
   this.actualAnswer = isItFriday(this.today);
 });
 
